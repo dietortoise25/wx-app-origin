@@ -1,0 +1,25 @@
+
+.container.data-v-7c1aba50 {
+		padding: 20rpx;
+}
+.demo-uni-row.data-v-7c1aba50 {
+		padding-left: 15rpx;
+}
+.info-item.data-v-7c1aba50 {
+		display: flex;
+		align-items: center;
+		margin-bottom: 10rpx;
+}
+.label.data-v-7c1aba50 {
+
+		width: 120rpx;
+		display: flex;
+		justify-content: space-between;
+		color: #666;
+		font-size: 28rpx;
+}
+.value.data-v-7c1aba50 {
+		color: #333;
+		font-size: 28rpx;
+		text-align: justify;
+}

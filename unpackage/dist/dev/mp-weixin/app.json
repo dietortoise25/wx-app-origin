@@ -1,0 +1,73 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/my/my",
+    "pages/todo/index",
+    "pages/acceptance/index"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/Securityinspection",
+      "pages": [
+        "inspectionlist",
+        "detailsofinspection",
+        "inspectionadd"
+      ]
+    },
+    {
+      "root": "pages/securitylog",
+      "pages": [
+        "loglist",
+        "logadd",
+        "logDetails"
+      ]
+    },
+    {
+      "root": "pages/fixedpoint",
+      "pages": [
+        "fixedpointadd",
+        "fixedpointDetails",
+        "Fixedpointlist"
+      ]
+    },
+    {
+      "root": "pages/Monitoring",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "selectedColor": "#373630",
+    "backgroundColor": "#FFFFFF",
+    "customStyle": "my-tabbar",
+    "list": [
+      {
+        "pagePath": "pages/todo/index",
+        "text": "待办",
+        "iconPath": "static/daiban.png",
+        "selectedIconPath": "static/daibans.png"
+      },
+      {
+        "pagePath": "pages/index/index",
+        "text": "应用",
+        "iconPath": "static/guanli.png",
+        "selectedIconPath": "static/guanlis.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "static/wode.png",
+        "selectedIconPath": "static/wodes.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

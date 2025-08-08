@@ -1,0 +1,150 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/my/my",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/todo/index",
+      "style": {
+        "navigationBarTitleText": "待办提醒"
+      }
+    },
+    {
+      "path": "pages/acceptance/index",
+      "style": {
+        "navigationBarTitleText": "支护验收"
+      }
+    }
+  ],
+  "subpackages": [
+    {
+      "root": "pages/Securityinspection",
+      "pages": [
+        {
+          "path": "inspectionlist",
+          "style": {
+            "navigationBarTitleText": "安全巡检"
+          }
+        },
+        {
+          "path": "detailsofinspection",
+          "style": {
+            "navigationBarTitleText": "巡检详情"
+          }
+        },
+        {
+          "path": "inspectionadd",
+          "style": {
+            "navigationBarTitleText": "安全巡检"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/securitylog",
+      "pages": [
+        {
+          "path": "loglist",
+          "style": {
+            "navigationBarTitleText": "安全日志"
+          }
+        },
+        {
+          "path": "logadd",
+          "style": {
+            "navigationBarTitleText": "安全日志"
+          }
+        },
+        {
+          "path": "logDetails",
+          "style": {
+            "navigationBarTitleText": "安全日志"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/fixedpoint",
+      "pages": [
+        {
+          "path": "fixedpointadd",
+          "style": {
+            "navigationBarTitleText": "定点巡查"
+          }
+        },
+        {
+          "path": "fixedpointDetails",
+          "style": {
+            "navigationBarTitleText": "定点巡查"
+          }
+        },
+        {
+          "path": "Fixedpointlist",
+          "style": {
+            "navigationBarTitleText": "定点巡查"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/Monitoring",
+      "pages": [
+        {
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "监控"
+          }
+        }
+      ]
+    }
+  ],
+
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "uniIdRouter": {},
+  "tabBar": {
+    "selectedColor": "#373630",
+    "backgroundColor": "#FFFFFF",
+    "customStyle": "my-tabbar",
+
+    "list": [
+      {
+        "pagePath": "pages/todo/index",
+        "text": "待办",
+        "iconPath": "static/daiban.png",
+        "selectedIconPath": "static/daibans.png"
+      },
+      {
+        "pagePath": "pages/index/index",
+        "text": "应用",
+        "iconPath": "static/guanli.png",
+        "selectedIconPath": "static/guanlis.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "static/wode.png",
+        "selectedIconPath": "static/wodes.png"
+      }
+    ]
+  }
+}

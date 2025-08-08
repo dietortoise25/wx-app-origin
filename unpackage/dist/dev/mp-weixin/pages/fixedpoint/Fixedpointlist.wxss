@@ -1,0 +1,97 @@
+
+.container.data-v-f32a29a7 {}
+.scroll-content.data-v-f32a29a7 {
+		height: 100%;
+}
+.inspection-item.data-v-f32a29a7 {
+		padding: 20rpx;
+		padding-left: 30rpx;
+		border-bottom: 1rpx solid #eee;
+}
+.item-title.data-v-f32a29a7 {
+		font-size: 32rpx;
+		color: #333;
+}
+.item-info.data-v-f32a29a7 {
+		display: flex;
+		align-items: center;
+		margin-top: 10rpx;
+}
+.info-label.data-v-f32a29a7 {
+		color: #999;
+		font-size: 28rpx;
+		margin-right: 10rpx;
+}
+.info-value.data-v-f32a29a7 {
+		color: #333;
+		font-size: 28rpx;
+}
+.normal-status.data-v-f32a29a7 {
+		color: green;
+}
+.other-status.data-v-f32a29a7 {
+		color: red;
+}
+.loading-tip.data-v-f32a29a7 {
+		text-align: center;
+		padding: 20rpx 0;
+		color: #999;
+		font-size: 28rpx;
+}
+.no-more-tip.data-v-f32a29a7 {
+		text-align: center;
+		padding: 20rpx 0;
+		color: #999;
+		font-size: 28rpx;
+}
+.fab-container.data-v-f32a29a7 {
+		position: fixed;
+		bottom: 20rpx;
+		right: 20rpx;
+}
+.fab-button.data-v-f32a29a7 {
+		width: 60rpx;
+		height: 60rpx;
+		background-color: #fff;
+		border-radius: 50%;
+		box-shadow: 0 2rpx 5rpx rgba(0, 0, 0, 0.3);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+}
+.fab-icon.data-v-f32a29a7 {
+		font-size: 40rpx;
+		color: #007AFF;
+}
+.fab-container.data-v-f32a29a7 {
+		position: fixed;
+		bottom: 20rpx;
+		right: 20rpx;
+}
+.plus-btn.data-v-f32a29a7 {
+		width: 60px;
+		height: 60px;
+		border-radius: 50%;
+		background-color: #fff;
+		/* 蓝色背景 */
+
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+		/* 可选：添加阴影 */
+}
+.plus-btn.data-v-f32a29a7::before,
+	.plus-btn.data-v-f32a29a7::after {
+		content: "";
+		position: absolute;
+		background-color: #2d8cf0;
+}
+.plus-btn.data-v-f32a29a7::before {
+		width: 24px;
+		height: 2px;
+}
+.plus-btn.data-v-f32a29a7::after {
+		width: 2px;
+		height: 24px;
+}

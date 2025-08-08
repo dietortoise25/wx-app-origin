@@ -1,0 +1,1 @@
+{"version":3,"file":"index.js","sources":["E:/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvYWNjZXB0YW5jZS9pbmRleC52dWU"],"sourcesContent":["import MiniProgramPage from 'C:/Users/w1583/Desktop/兼职/jinkongxitong/pages/acceptance/index.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}
